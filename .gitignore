@@ -1,0 +1,14 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Node and build output
+node_modules/
+out/
+dist/
+build/
+.remotion/
+
+# Raw transcripts may be copyrighted. Keep them local only.
+# The public repo ships the notes, not the raw transcript text.
+transcripts/raw/
